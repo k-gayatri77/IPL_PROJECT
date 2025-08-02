@@ -1,0 +1,149 @@
+2025-08-01 22:38:34,213:INFO:package: mysql.connector.plugins
+2025-08-01 22:38:34,213:INFO:plugin_name: caching_sha2_password
+2025-08-01 22:38:34,214:INFO:AUTHENTICATION_PLUGIN_CLASS: MySQLCachingSHA2PasswordAuthPlugin
+2025-08-01 22:38:34,219:ERROR:Database connection failed: 1045 (28000): Access denied for user 'root'@'localhost' (using password: YES)
+2025-08-01 23:07:56,911:ERROR:Database connection failed: 2003: Can't connect to MySQL server on 'localhost:3306' (Errno 10061: No connection could be made because the target machine actively refused it)
+2025-08-02 00:00:01,228:INFO:package: mysql.connector.plugins
+2025-08-02 00:00:01,228:INFO:plugin_name: caching_sha2_password
+2025-08-02 00:00:01,228:INFO:AUTHENTICATION_PLUGIN_CLASS: MySQLCachingSHA2PasswordAuthPlugin
+2025-08-02 00:00:01,230:INFO:Connected to MySQL successfully.
+2025-08-02 00:00:01,253:ERROR:Table creation failed: 1064 (42000): You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'over INT,
+            ball INT,
+            batsman VARCHAR(100),
+            no' at line 6
+2025-08-02 00:01:56,977:INFO:package: mysql.connector.plugins
+2025-08-02 00:01:56,977:INFO:plugin_name: caching_sha2_password
+2025-08-02 00:01:56,977:INFO:AUTHENTICATION_PLUGIN_CLASS: MySQLCachingSHA2PasswordAuthPlugin
+2025-08-02 00:01:56,978:INFO:Connected to MySQL successfully.
+2025-08-02 00:01:57,052:INFO:Tables created successfully.
+2025-08-02 00:01:57,081:ERROR:CSV file not found: [Errno 2] No such file or directory: '../data/deliveries.csv'
+2025-08-02 00:04:16,608:INFO:package: mysql.connector.plugins
+2025-08-02 00:04:16,608:INFO:plugin_name: caching_sha2_password
+2025-08-02 00:04:16,608:INFO:AUTHENTICATION_PLUGIN_CLASS: MySQLCachingSHA2PasswordAuthPlugin
+2025-08-02 00:04:16,609:INFO:Connected to MySQL successfully.
+2025-08-02 00:04:16,656:INFO:Tables created successfully.
+2025-08-02 00:04:16,873:ERROR:Unhandled error: cannot access local variable 'matches' where it is not associated with a value
+2025-08-02 00:05:17,541:INFO:package: mysql.connector.plugins
+2025-08-02 00:05:17,541:INFO:plugin_name: caching_sha2_password
+2025-08-02 00:05:17,541:INFO:AUTHENTICATION_PLUGIN_CLASS: MySQLCachingSHA2PasswordAuthPlugin
+2025-08-02 00:05:17,542:INFO:Connected to MySQL successfully.
+2025-08-02 00:05:17,586:INFO:Tables created successfully.
+2025-08-02 00:05:17,819:ERROR:Unhandled error: cannot access local variable 'matches' where it is not associated with a value
+2025-08-02 00:08:08,232:INFO:package: mysql.connector.plugins
+2025-08-02 00:08:08,232:INFO:plugin_name: caching_sha2_password
+2025-08-02 00:08:08,232:INFO:AUTHENTICATION_PLUGIN_CLASS: MySQLCachingSHA2PasswordAuthPlugin
+2025-08-02 00:08:08,233:INFO:Connected to MySQL successfully.
+2025-08-02 00:08:08,238:INFO:Tables created successfully.
+2025-08-02 00:11:41,003:INFO:package: mysql.connector.plugins
+2025-08-02 00:11:41,003:INFO:plugin_name: caching_sha2_password
+2025-08-02 00:11:41,003:INFO:AUTHENTICATION_PLUGIN_CLASS: MySQLCachingSHA2PasswordAuthPlugin
+2025-08-02 00:11:41,004:INFO:Connected to MySQL successfully.
+2025-08-02 00:11:41,046:INFO:Tables created successfully.
+2025-08-02 00:11:41,479:ERROR:Data insertion failed: 1064 (42000): You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'over, ball, batsman,
+                    non_striker, bowler, is_super_over, wid' at line 2
+2025-08-02 00:13:40,644:INFO:package: mysql.connector.plugins
+2025-08-02 00:13:40,644:INFO:plugin_name: caching_sha2_password
+2025-08-02 00:13:40,644:INFO:AUTHENTICATION_PLUGIN_CLASS: MySQLCachingSHA2PasswordAuthPlugin
+2025-08-02 00:13:40,646:INFO:Connected to MySQL successfully.
+2025-08-02 00:13:40,689:INFO:Tables created successfully.
+2025-08-02 00:14:37,533:INFO:Data inserted into MySQL successfully.
+2025-08-02 00:25:46,274:INFO:package: mysql.connector.plugins
+2025-08-02 00:25:46,275:INFO:plugin_name: caching_sha2_password
+2025-08-02 00:25:46,275:INFO:AUTHENTICATION_PLUGIN_CLASS: MySQLCachingSHA2PasswordAuthPlugin
+2025-08-02 00:25:46,276:INFO:Connected to MySQL successfully.
+2025-08-02 00:25:46,324:INFO:Tables created successfully.
+2025-08-02 00:26:43,558:INFO:Data inserted into MySQL successfully.
+2025-08-02 00:29:03,016:INFO:Report saved: team_wins.csv
+2025-08-02 00:29:03,023:INFO:Report saved: season_wins.csv
+2025-08-02 00:34:27,333:INFO:package: mysql.connector.plugins
+2025-08-02 00:34:27,333:INFO:plugin_name: caching_sha2_password
+2025-08-02 00:34:27,333:INFO:AUTHENTICATION_PLUGIN_CLASS: MySQLCachingSHA2PasswordAuthPlugin
+2025-08-02 00:34:27,334:INFO:Connected to MySQL successfully.
+2025-08-02 00:34:27,383:INFO:Tables created successfully.
+2025-08-02 00:35:02,808:INFO:Data inserted into MySQL successfully.
+2025-08-02 00:38:57,476:INFO:package: mysql.connector.plugins
+2025-08-02 00:38:57,476:INFO:plugin_name: caching_sha2_password
+2025-08-02 00:38:57,476:INFO:AUTHENTICATION_PLUGIN_CLASS: MySQLCachingSHA2PasswordAuthPlugin
+2025-08-02 00:38:57,477:INFO:Connected to MySQL successfully.
+2025-08-02 00:38:57,523:INFO:Tables created successfully.
+2025-08-02 00:39:42,620:INFO:Data inserted into MySQL successfully.
+2025-08-02 00:41:58,828:INFO:package: mysql.connector.plugins
+2025-08-02 00:41:58,829:INFO:plugin_name: caching_sha2_password
+2025-08-02 00:41:58,829:INFO:AUTHENTICATION_PLUGIN_CLASS: MySQLCachingSHA2PasswordAuthPlugin
+2025-08-02 00:41:58,830:INFO:Connected to MySQL successfully.
+2025-08-02 00:41:58,880:INFO:Tables created successfully.
+2025-08-02 00:42:44,948:INFO:Data inserted into MySQL successfully.
+2025-08-02 00:43:43,542:INFO:package: mysql.connector.plugins
+2025-08-02 00:43:43,542:INFO:plugin_name: caching_sha2_password
+2025-08-02 00:43:43,542:INFO:AUTHENTICATION_PLUGIN_CLASS: MySQLCachingSHA2PasswordAuthPlugin
+2025-08-02 00:43:43,543:INFO:Connected to MySQL successfully.
+2025-08-02 00:43:43,589:INFO:Tables created successfully.
+2025-08-02 00:44:38,087:INFO:Data inserted into MySQL successfully.
+2025-08-02 00:46:08,438:INFO:package: mysql.connector.plugins
+2025-08-02 00:46:08,438:INFO:plugin_name: caching_sha2_password
+2025-08-02 00:46:08,438:INFO:AUTHENTICATION_PLUGIN_CLASS: MySQLCachingSHA2PasswordAuthPlugin
+2025-08-02 00:46:08,439:INFO:Connected to MySQL successfully.
+2025-08-02 00:46:08,485:INFO:Tables created successfully.
+2025-08-02 00:47:09,721:INFO:Data inserted into MySQL successfully.
+2025-08-02 00:54:15,751:INFO:package: mysql.connector.plugins
+2025-08-02 00:54:15,751:INFO:plugin_name: caching_sha2_password
+2025-08-02 00:54:15,751:INFO:AUTHENTICATION_PLUGIN_CLASS: MySQLCachingSHA2PasswordAuthPlugin
+2025-08-02 00:54:15,752:INFO:Connected to MySQL successfully.
+2025-08-02 00:54:15,757:INFO:Tables created successfully.
+2025-08-02 00:55:02,960:INFO:Data inserted into MySQL successfully.
+2025-08-02 00:56:48,062:INFO:package: mysql.connector.plugins
+2025-08-02 00:56:48,076:INFO:plugin_name: caching_sha2_password
+2025-08-02 00:56:48,076:INFO:AUTHENTICATION_PLUGIN_CLASS: MySQLCachingSHA2PasswordAuthPlugin
+2025-08-02 00:56:48,077:INFO:Connected to MySQL successfully.
+2025-08-02 00:56:48,082:INFO:Tables created successfully.
+2025-08-02 00:57:30,091:INFO:Data inserted into MySQL successfully.
+2025-08-02 01:09:30,590:INFO:package: mysql.connector.plugins
+2025-08-02 01:09:30,590:INFO:plugin_name: caching_sha2_password
+2025-08-02 01:09:30,590:INFO:AUTHENTICATION_PLUGIN_CLASS: MySQLCachingSHA2PasswordAuthPlugin
+2025-08-02 01:09:30,591:INFO:Connected to MySQL successfully.
+2025-08-02 01:09:30,640:INFO:Tables created successfully.
+2025-08-02 01:10:32,841:INFO:Data inserted into MySQL successfully.
+2025-08-02 01:17:59,387:INFO:package: mysql.connector.plugins
+2025-08-02 01:17:59,387:INFO:plugin_name: caching_sha2_password
+2025-08-02 01:17:59,387:INFO:AUTHENTICATION_PLUGIN_CLASS: MySQLCachingSHA2PasswordAuthPlugin
+2025-08-02 01:17:59,388:INFO:Connected to MySQL successfully.
+2025-08-02 01:17:59,400:INFO:Tables created successfully.
+2025-08-02 01:18:50,182:INFO:Data inserted into MySQL successfully.
+2025-08-02 09:27:18,525:INFO:package: mysql.connector.plugins
+2025-08-02 09:27:18,526:INFO:plugin_name: caching_sha2_password
+2025-08-02 09:27:18,526:INFO:AUTHENTICATION_PLUGIN_CLASS: MySQLCachingSHA2PasswordAuthPlugin
+2025-08-02 09:27:18,527:INFO:Connected to MySQL successfully.
+2025-08-02 09:27:18,532:INFO:Tables created successfully.
+2025-08-02 09:27:49,583:INFO:Data inserted into MySQL successfully.
+2025-08-02 09:28:45,181:INFO:package: mysql.connector.plugins
+2025-08-02 09:28:45,181:INFO:plugin_name: caching_sha2_password
+2025-08-02 09:28:45,181:INFO:AUTHENTICATION_PLUGIN_CLASS: MySQLCachingSHA2PasswordAuthPlugin
+2025-08-02 09:28:45,182:INFO:Connected to MySQL successfully.
+2025-08-02 09:28:45,199:INFO:Tables created successfully.
+2025-08-02 09:29:11,658:INFO:Data inserted into MySQL successfully.
+2025-08-02 09:29:53,844:INFO:package: mysql.connector.plugins
+2025-08-02 09:29:53,844:INFO:plugin_name: caching_sha2_password
+2025-08-02 09:29:53,844:INFO:AUTHENTICATION_PLUGIN_CLASS: MySQLCachingSHA2PasswordAuthPlugin
+2025-08-02 09:29:53,846:INFO:Connected to MySQL successfully.
+2025-08-02 09:29:53,862:INFO:Tables created successfully.
+2025-08-02 09:30:20,768:INFO:Data inserted into MySQL successfully.
+2025-08-02 09:36:09,312:INFO:package: mysql.connector.plugins
+2025-08-02 09:36:09,313:INFO:plugin_name: caching_sha2_password
+2025-08-02 09:36:09,313:INFO:AUTHENTICATION_PLUGIN_CLASS: MySQLCachingSHA2PasswordAuthPlugin
+2025-08-02 09:36:09,314:INFO:Connected to MySQL successfully.
+2025-08-02 09:36:09,328:INFO:Tables created successfully.
+2025-08-02 09:36:54,256:INFO:Data inserted into MySQL successfully.
+2025-08-02 09:40:01,164:INFO:package: mysql.connector.plugins
+2025-08-02 09:40:01,165:INFO:plugin_name: caching_sha2_password
+2025-08-02 09:40:01,165:INFO:AUTHENTICATION_PLUGIN_CLASS: MySQLCachingSHA2PasswordAuthPlugin
+2025-08-02 09:40:01,165:INFO:Connected to MySQL successfully.
+2025-08-02 09:40:01,180:INFO:Tables created successfully.
+2025-08-02 09:40:28,207:INFO:Data inserted into MySQL successfully.
+2025-08-02 09:41:41,051:INFO:Report saved: team_wins.csv
+2025-08-02 09:41:41,061:INFO:Report saved: season_wins.csv
+2025-08-02 09:52:22,018:INFO:package: mysql.connector.plugins
+2025-08-02 09:52:22,018:INFO:plugin_name: caching_sha2_password
+2025-08-02 09:52:22,018:INFO:AUTHENTICATION_PLUGIN_CLASS: MySQLCachingSHA2PasswordAuthPlugin
+2025-08-02 09:52:22,019:INFO:Connected to MySQL successfully.
+2025-08-02 09:52:22,034:INFO:Tables created successfully.
+2025-08-02 09:52:57,222:INFO:Data inserted into MySQL successfully.
